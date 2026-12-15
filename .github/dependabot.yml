@@ -29,4 +29,4 @@ updates:
       prettier:
         patterns:
           - 'prettier*'
-          - '@trivago/prettier-plugin-sort-imports'
+          - '@ianvs/prettier-plugin-sort-imports'
